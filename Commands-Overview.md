@@ -1,4 +1,6 @@
-Welcome to the Xajax-PHP-7 wiki!### Ajax Html 
+Welcome to the Xajax-PHP-7 wiki!
+
+### Ajax Html 
 
 |type|command| initial page load | ajax request| ajax response | short description | reference pages |
 |---|---|---|---|---|---|---|
