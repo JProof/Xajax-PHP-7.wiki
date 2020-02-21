@@ -16,10 +16,10 @@ Welcome to the Xajax-PHP-7 wiki!
 
 |type|command| initial page load | ajax request| ajax response | short description | reference pages |
 |---|---|---|---|---|---|---|
-| ajax response |`$objResponse->classSet($element, $classNameToTouch);`|-| - | x |set an classname to html-attribute class="" if exists|<https://demo.jybrid.com/schematic-ajax-classNames.php>|
-| ajax response |`$objResponse->classClear($element);`|-| - | x |clear all classes from the html-attribute class=""|<https://demo.jybrid.com/schematic-ajax-classNames.php>|
-| ajax response |`$objResponse->classAdd($element, $classNameToTouch);`|-| - | x |add classname to html-attribute class=""|<https://demo.jybrid.com/schematic-ajax-classNames.php>|
-| ajax response |`$objResponse->classRemove($element, $classNameToTouch);`|-| - | x |remove the classname from html-attribute class="" if exists|<https://demo.jybrid.com/schematic-ajax-classNames.php>|
+| ajax response |`$objResponse->classSet($element, $classNameString);`|-| - | x |set an classname to html-attribute class="" if exists|<https://demo.jybrid.com/ajax-classNames.php>|
+| ajax response |`$objResponse->classClear($element);`|-| - | x |clear all classes from the html-attribute class=""|<https://demo.jybrid.com/ajax-classNames.php>|
+| ajax response |`$objResponse->classAdd($element, $classNameString);`|-| - | x |add classname to html-attribute class=""|<https://demo.jybrid.com/ajax-classNames.php>|
+| ajax response |`$objResponse->classRemove($element, $classNameString);`|-| - | x |remove the classname from html-attribute class="" if exists|<https://demo.jybrid.com/ajax-classNames.php>|
 
 
 ### Ajax html attributes
