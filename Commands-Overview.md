@@ -1,14 +1,18 @@
 Welcome to the Xajax-PHP-7 wiki!
 
-### Ajax Html 
 
-|type|command| initial page load | ajax request| ajax response | short description | reference pages |
-|---|---|---|---|---|---|---|
-| ajax response |`$objResponse->html($element,'Text or Html-Tags');`|-| - | x |Inserts Text/Html into the given html-tag-id|<https://jybrid.com/ajax-response/html-append-and-prepend>|
-| ajax response |`$objResponse->remove($element);`|-| - | x |Removes the Element if it exists |<https://jybrid.com/ajax-response/html#ajax-remove-element> <https://demo.jybrid.com/schematic-ajax-html.php>|
-| ajax response |`$objResponse->removeAll($elements);`|-| - | x |Remove all Elements with given querySelector |<https://jybrid.com/ajax-response/html#ajax-remove-element> <https://demo.jybrid.com/schematic-ajax-html.php>|
-| ajax response |`$objResponse->prependHtml($parentElement, 'Text or Html-Tags');`|-| - | x |Inserts Text/Html at first position in parentElement|<https://jybrid.com/ajax-response/html-append-and-prepend>|
-| ajax response |`$objResponse->appendHtml($parentElement, 'Text or Html-Tags');`|-| - | x |Inserts Text/Html at last position in parentElement|<https://jybrid.com/ajax-response/html-append-and-prepend>|
+### Ajax Response Html Commands 
+
+[Documentation Page](https://jybrid.com/docs/ajax-response/ajax-html?target=_blank)
+
+|command| short description | reference pages |
+|---|---|---|
+|`$objResponse->html($element,'Text or Html-Tags');`|Inserts Text/Html into the given html element|[Ajax insert Html](https://demo.jybrid.com/ajax-html.php?target=_blank)|
+|`$objResponse->html($element);`|Clear/Empty with Ajax Html Element|[Ajax clear/empty Html](https://demo.jybrid.com/ajax-html.php?target=_blank)|
+|`$objResponse->remove($element);`|Removes the Element if it exists |[Ajax remove Element](https://demo.jybrid.com/ajax-html.php?target=_blank)|
+|`$objResponse->removeAll($elements);`|Remove all Elements with given querySelector |[Ajax remove all Elements](https://demo.jybrid.com/ajax-html.php?target=_blank)|
+|`$objResponse->prependHtml($parentElement, 'Text or Html-Tag');`|Inserts Text/Html at first position in parentElement|[Ajax prepend Element](https://demo.jybrid.com/ajax-html-prepend-append.php?target=_blank)|
+|`$objResponse->appendHtml($parentElement, 'Text or Html-Tag');`|Inserts Text/Html at last position in parentElement|[Ajax append Element](https://demo.jybrid.com/ajax-html-prepend-append.php?target=_blank)|
 
 
 
@@ -43,7 +47,6 @@ Welcome to the Xajax-PHP-7 wiki!
 | ajax response |`$objResponse->removeEvents($element, 'click');`|-| - | x |remove all click events from element|<https://demo.jybrid.com/schematic-ajax-events-dom.php>|
 | ajax response |`$objResponse->removeEvents($element, 'click');`|-| - | x |remove all click events from element|<https://demo.jybrid.com/schematic-ajax-events-dom.php>|
 
-### Ajax respons calls with php javascript-method
 
 |type|command| initial page load | ajax request| ajax response | short description | reference pages |
 |---|---|---|---|---|---|---|
@@ -54,8 +57,8 @@ Welcome to the Xajax-PHP-7 wiki!
 
 |type|command| initial page load | ajax request| ajax response | short description | reference pages |
 |---|---|---|---|---|---|---|
-|optional|`Factory::getInstance()->getConfig()->setCleanBuffer(true);`|-| x | x |tries to catch echo'd content|<https://demo.jybrid.com/schematic-ajax-response-cleanbuffer.php>|
-|required|`Factory::processRequest(true);`|-| x | x |sends the ajax response back to the client-browser| |
+|optional|`Jybrid::getConfig()->setCleanBuffer(true);`|-| x | x |tries to catch echo'd content|<https://demo.jybrid.com/schematic-ajax-response-cleanbuffer.php>|
+|required|`Factory::responseRequest(true);`|-| x | x |sends the ajax response back to the client-browser| |
 
 ### Ajax http-request header 
 
@@ -63,12 +66,12 @@ all Request / single request
 
 |type|command| initial page load | ajax request| ajax response | short description | reference pages |
 |---|---|---|---|---|---|---|
-| ajax request all/global |`Factory::getHeaders()->addHeaderCommon('jybrid-Ajax-Request-Common-Header', 'Post/GetHeaderValue');`|x| - | - |request GET or POST header(based upon the request-method)|<https://demo.jybrid.com/schematic-ajax-http-request-response-header.php>|
-| ajax request all/global |`Factory::getHeaders()->addHeaderPost('jybrid-Ajax-Request-Post-Header', 'Request-POST-Header');`|x| - | - |request POST header|<https://demo.jybrid.com/schematic-ajax-http-request-response-header.php>|
-| ajax request all/global |`Factory::getHeaders()->addHeaderGet('jybrid-Ajax-Request-Get-Header', 'Post/GetHeaderValue');`|x| - | - |request GET header|<https://demo.jybrid.com/schematic-ajax-http-request-response-header.php>|
-| ajax request single/individual|`Request::gi()->addHeaderCommon('jybrid-Ajax-Request-Common-Header', 'Post/GetHeaderValue');`|x| - | - |request GET or POST header(based upon the request-method) particular request|<https://demo.jybrid.com/schematic-ajax-http-request-response-header.php>|
-| ajax request single/individual|`Request::gi()->addHeaderPost('jybrid-Ajax-Request-Post-Header', 'Request-POST-Header');`|x| - | - |request POST header particular request|<https://demo.jybrid.com/schematic-ajax-http-request-response-header.php>|
-| ajax request single/individual|`Request::gi()->addHeaderGet('jybrid-Ajax-Request-Get-Header', 'Post/GetHeaderValue');`|x| - | - |request GET header particular request|<https://demo.jybrid.com/schematic-ajax-http-request-response-header.php>|
+| ajax request all/global |`Jybrid::getHeaders()->addHeaderCommon('jybrid-Ajax-Request-Common-Header', 'Post/GetHeaderValue');`|x| - | - |request GET or POST header(based upon the request-method)|<https://demo.jybrid.com/schematic-ajax-http-request-response-header.php>|
+| ajax request all/global |`Jybrid::getHeaders()->addHeaderPost('jybrid-Ajax-Request-Post-Header', 'Request-POST-Header');`|x| - | - |request POST header|<https://demo.jybrid.com/schematic-ajax-http-request-response-header.php>|
+| ajax request all/global |`Jybrid::getHeaders()->addHeaderGet('jybrid-Ajax-Request-Get-Header', 'Post/GetHeaderValue');`|x| - | - |request GET header|<https://demo.jybrid.com/schematic-ajax-http-request-response-header.php>|
+| ajax request single/individual|`Jybrid::prepareRequest()->addHeaderCommon('jybrid-Ajax-Request-Common-Header', 'Post/GetHeaderValue');`|x| - | - |request GET or POST header(based upon the request-method) particular request|<https://demo.jybrid.com/schematic-ajax-http-request-response-header.php>|
+| ajax request single/individual|`Jybrid::prepareRequest()->addHeaderPost('jybrid-Ajax-Request-Post-Header', 'Request-POST-Header');`|x| - | - |request POST header particular request|<https://demo.jybrid.com/schematic-ajax-http-request-response-header.php>|
+| ajax request single/individual|`Jybrid::prepareRequest()->addHeaderGet('jybrid-Ajax-Request-Get-Header', 'Post/GetHeaderValue');`|x| - | - |request GET header particular request|<https://demo.jybrid.com/schematic-ajax-http-request-response-header.php>|
 
 ### Ajax http-response header 
 
