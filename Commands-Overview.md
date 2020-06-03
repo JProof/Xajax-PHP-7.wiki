@@ -35,6 +35,7 @@ Welcome to the Xajax-PHP-7 wiki!
 | ajax response |`$objResponse->attribAppend($element, 'value', ' +Value');`|-| - | x |appends attribute value |<https://demo.jybrid.com/schematic-ajax-attributes>|
 | ajax response |`$objResponse->attribRemove($element, 'disabled');`|-| - | x |remove attribute if exists|<https://demo.jybrid.com/schematic-ajax-attributes>|
 | ajax response |`$objResponse->attribClear($element, 'disabled');`|-| - | x |empties attribute value if exists|<https://demo.jybrid.com/schematic-ajax-attributes>|
+| ajax response |`$objResponse->setValue('myInput','my input content ');`|-| - | x |set value in input or textarea||
 
 ### Ajax javascript events during response
 
